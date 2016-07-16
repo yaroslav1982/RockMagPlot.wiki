@@ -1,5 +1,7 @@
 RockMagPlot program plots diagrams in CorelDRAW from CSV or other data files. 
 
+Feedback: yaroslav1982@mail.ru
+
 RockMagPlot.gms is Macro Storage for RockMagPlot.
 
 This picture shows how to open data files and draw diagrams.
